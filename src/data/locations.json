@@ -1,0 +1,272 @@
+[
+  {
+    "id": "jur_A",
+    "name": "Central Zone (Sitabuldi & Civil Lines)",
+    "type": "jurisdiction",
+    "jurisdictionId": "jur_A",
+    "jurisdictionName": "Zone A: Central",
+    "coordinates": { "x": 500, "y": 240 },
+    "description": "Administrative & commercial core under NMC Central Division.",
+    "aliases": ["Sitabuldi", "Civil Lines", "Zero Mile", "NMC Central", "Zone A"]
+  },
+  {
+    "id": "jur_B",
+    "name": "West Zone (Dharampeth & Ramdaspeth)",
+    "type": "jurisdiction",
+    "jurisdictionId": "jur_B",
+    "jurisdictionName": "Zone B: West",
+    "coordinates": { "x": 260, "y": 370 },
+    "description": "High-density retail, medical corridor and Shankar Nagar bottleneck zone.",
+    "aliases": ["Dharampeth", "Ramdaspeth", "Shankar Nagar", "Law College", "Zone B"]
+  },
+  {
+    "id": "jur_C",
+    "name": "South Zone (MIDC & IT Park)",
+    "type": "jurisdiction",
+    "jurisdictionId": "jur_C",
+    "jurisdictionName": "Zone C: South",
+    "coordinates": { "x": 380, "y": 620 },
+    "description": "Industrial tech corridor, VNIT research hub and South Ring Road bypass.",
+    "aliases": ["IT Park", "MIDC Hingna", "VNIT", "Trimurti Nagar", "Ring Road South", "Zone C"]
+  },
+  {
+    "id": "jur_D",
+    "name": "East Zone (Gandhibagh & Cotton Market)",
+    "type": "jurisdiction",
+    "jurisdictionId": "jur_D",
+    "jurisdictionName": "Zone D: East",
+    "coordinates": { "x": 780, "y": 420 },
+    "description": "Wholesale trade, railway transit terminal, and Great Nag Road transit corridor.",
+    "aliases": ["Cotton Market", "Gandhibagh", "Nagpur Station", "Medical Square", "Zone D"]
+  },
+  {
+    "id": "J1",
+    "name": "Sitabuldi Interchange Square",
+    "type": "junction",
+    "jurisdictionId": "jur_A",
+    "jurisdictionName": "Zone A: Central",
+    "coordinates": { "x": 460, "y": 280 },
+    "description": "Central metro interchange, heavy pedestrian & commercial transit point.",
+    "aliases": ["Sitabuldi Square", "Buldi Metro", "Sitabuldi Main"]
+  },
+  {
+    "id": "J2",
+    "name": "Civil Lines Administrative Square",
+    "type": "junction",
+    "jurisdictionId": "jur_A",
+    "jurisdictionName": "Zone A: Central",
+    "coordinates": { "x": 390, "y": 170 },
+    "description": "Government administrative headquarters, High Court and Divisional Commissionerate.",
+    "aliases": ["Civil Lines", "High Court Square", "Divisional Commissioner"]
+  },
+  {
+    "id": "J3",
+    "name": "Zero Mile Monument Junction",
+    "type": "junction",
+    "jurisdictionId": "jur_A",
+    "jurisdictionName": "Zone A: Central",
+    "coordinates": { "x": 520, "y": 210 },
+    "description": "Geographical center of India, arterial crossroads between East and West corridors.",
+    "aliases": ["Zero Mile", "Zero Mile Square", "Center of India"]
+  },
+  {
+    "id": "J4",
+    "name": "RBI Square Arterial",
+    "type": "junction",
+    "jurisdictionId": "jur_A",
+    "jurisdictionName": "Zone A: Central",
+    "coordinates": { "x": 580, "y": 160 },
+    "description": "Major banking & administrative corridor junction linking Central to East.",
+    "aliases": ["RBI Square", "Reserve Bank", "Kingsway Junction"]
+  },
+  {
+    "id": "J5",
+    "name": "Samvidhan Square (Kasturchand Park)",
+    "type": "junction",
+    "jurisdictionId": "jur_A",
+    "jurisdictionName": "Zone A: Central",
+    "coordinates": { "x": 640, "y": 230 },
+    "description": "Transit junction connecting Central hub to Eastern railway gateway.",
+    "aliases": ["Samvidhan Square", "KP Ground", "Kasturchand Park"]
+  },
+  {
+    "id": "J6",
+    "name": "Dharampeth Coffee House Square",
+    "type": "junction",
+    "jurisdictionId": "jur_B",
+    "jurisdictionName": "Zone B: West",
+    "coordinates": { "x": 230, "y": 280 },
+    "description": "Iconic commercial square with dense retail and cafe traffic.",
+    "aliases": ["Dharampeth Square", "Coffee House Square", "West High Court Road"]
+  },
+  {
+    "id": "J7",
+    "name": "Law College Square",
+    "type": "junction",
+    "jurisdictionId": "jur_B",
+    "jurisdictionName": "Zone B: West",
+    "coordinates": { "x": 190, "y": 380 },
+    "description": "Major western arterial entrance, university corridor and educational hub.",
+    "aliases": ["Law College", "Law College Square", "Amravati Road Link"]
+  },
+  {
+    "id": "J8",
+    "name": "Shankar Nagar Square (Primary Bottleneck)",
+    "type": "junction",
+    "jurisdictionId": "jur_B",
+    "jurisdictionName": "Zone B: West",
+    "coordinates": { "x": 270, "y": 420 },
+    "description": "Critical bottleneck junction handling peak commuter load from Zone A & C.",
+    "aliases": ["Shankar Nagar", "Shankar Nagar Square", "J8 Bottleneck"]
+  },
+  {
+    "id": "J9",
+    "name": "Ramdaspeth Canal Road Junction",
+    "type": "junction",
+    "jurisdictionId": "jur_B",
+    "jurisdictionName": "Zone B: West",
+    "coordinates": { "x": 370, "y": 370 },
+    "description": "Key medical hospital corridor and border connection to Central Sitabuldi.",
+    "aliases": ["Ramdaspeth", "Canal Road", "Central Bazaar Road"]
+  },
+  {
+    "id": "J10",
+    "name": "Shivaji Nagar Residential Square",
+    "type": "junction",
+    "jurisdictionId": "jur_B",
+    "jurisdictionName": "Zone B: West",
+    "coordinates": { "x": 240, "y": 500 },
+    "description": "High-density residential feeder into Shankar Nagar and South bypass.",
+    "aliases": ["Shivaji Nagar", "Shivaji Nagar Square", "LAD College Road"]
+  },
+  {
+    "id": "J11",
+    "name": "VNIT Gate / Bajaj Nagar Square",
+    "type": "junction",
+    "jurisdictionId": "jur_C",
+    "jurisdictionName": "Zone C: South",
+    "coordinates": { "x": 330, "y": 550 },
+    "description": "Educational research institute gateway and border transit junction with West Zone.",
+    "aliases": ["VNIT Square", "Bajaj Nagar", "VNIT Gate"]
+  },
+  {
+    "id": "J12",
+    "name": "Nagpur IT Park Junction",
+    "type": "junction",
+    "jurisdictionId": "jur_C",
+    "jurisdictionName": "Zone C: South",
+    "coordinates": { "x": 280, "y": 660 },
+    "description": "Major tech park employment center with heavy morning peak inbound commuters.",
+    "aliases": ["IT Park", "Gayatri Nagar", "Parsodi IT Park"]
+  },
+  {
+    "id": "J13",
+    "name": "Hingna T-Point / Subhash Nagar",
+    "type": "junction",
+    "jurisdictionId": "jur_C",
+    "jurisdictionName": "Zone C: South",
+    "coordinates": { "x": 190, "y": 680 },
+    "description": "Industrial zone gateway connecting MIDC heavy freight to inner city.",
+    "aliases": ["Hingna T-Point", "Subhash Nagar Metro", "Hingna Road"]
+  },
+  {
+    "id": "J14",
+    "name": "Mate Square / Laxmi Nagar",
+    "type": "junction",
+    "jurisdictionId": "jur_C",
+    "jurisdictionName": "Zone C: South",
+    "coordinates": { "x": 440, "y": 590 },
+    "description": "Arterial junction connecting South Zone to Central and Eastern corridors.",
+    "aliases": ["Mate Square", "Laxmi Nagar Square", "Abhyankar Nagar Road"]
+  },
+  {
+    "id": "J15",
+    "name": "Ring Road South Interchange",
+    "type": "junction",
+    "jurisdictionId": "jur_C",
+    "jurisdictionName": "Zone C: South",
+    "coordinates": { "x": 480, "y": 700 },
+    "description": "High-capacity outer ring road bypass capable of absorbing diverted traffic.",
+    "aliases": ["Ring Road South", "Pratap Nagar Bypass", "Outer Ring South"]
+  },
+  {
+    "id": "J16",
+    "name": "Cotton Market Square",
+    "type": "junction",
+    "jurisdictionId": "jur_D",
+    "jurisdictionName": "Zone D: East",
+    "coordinates": { "x": 710, "y": 320 },
+    "description": "Historic wholesale agricultural market with constant commercial logistics flow.",
+    "aliases": ["Cotton Market", "Ghat Road Junction", "Subhash Road"]
+  },
+  {
+    "id": "J17",
+    "name": "Gandhibagh Central Junction",
+    "type": "junction",
+    "jurisdictionId": "jur_D",
+    "jurisdictionName": "Zone D: East",
+    "coordinates": { "x": 840, "y": 340 },
+    "description": "Dense eastern commercial trading corridor and market gateway.",
+    "aliases": ["Gandhibagh", "Itwari Link", "Central Avenue East"]
+  },
+  {
+    "id": "J18",
+    "name": "Nagpur Railway Station (East Terminal)",
+    "type": "junction",
+    "jurisdictionId": "jur_D",
+    "jurisdictionName": "Zone D: East",
+    "coordinates": { "x": 760, "y": 240 },
+    "description": "Main intercity transit terminal handling extensive passenger arrivals.",
+    "aliases": ["Nagpur Station", "Station East Terminal", "Railway Chhatrapati"]
+  },
+  {
+    "id": "J19",
+    "name": "Medical Square Arterial",
+    "type": "junction",
+    "jurisdictionId": "jur_D",
+    "jurisdictionName": "Zone D: East",
+    "coordinates": { "x": 730, "y": 480 },
+    "description": "Government Medical College hospital square, major emergency arterial route.",
+    "aliases": ["Medical Square", "GMC Square", "Untkhana Road"]
+  },
+  {
+    "id": "J20",
+    "name": "Great Nag Road Eastern Bypass",
+    "type": "junction",
+    "jurisdictionId": "jur_D",
+    "jurisdictionName": "Zone D: East",
+    "coordinates": { "x": 850, "y": 550 },
+    "description": "Wide 6-lane eastern bypass artery connecting East Zone to South corridor.",
+    "aliases": ["Great Nag Road", "Ashok Square Link", "East Bypass J20"]
+  },
+  {
+    "id": "R17",
+    "name": "Corridor R17: Shankar Nagar - Ramdaspeth Main Arterial",
+    "type": "road",
+    "jurisdictionId": "jur_B",
+    "jurisdictionName": "Zone B: West",
+    "coordinates": { "x": 320, "y": 395 },
+    "description": "Critical peak bottleneck artery prone to 140%+ morning overload.",
+    "aliases": ["Corridor R17", "R17", "Shankar Nagar Road", "Ramdaspeth Link"]
+  },
+  {
+    "id": "R1",
+    "name": "Corridor R1: Wardha Road - Sitabuldi Spine",
+    "type": "road",
+    "jurisdictionId": "jur_A",
+    "jurisdictionName": "Zone A: Central",
+    "coordinates": { "x": 480, "y": 245 },
+    "description": "Primary central spine connecting Zero Mile to Sitabuldi Interchange.",
+    "aliases": ["Wardha Road Spine", "R1", "Sitabuldi Flyover"]
+  },
+  {
+    "id": "R_Bypass_C",
+    "name": "Corridor C Bypass: Laxmi Nagar - Ring Road South Bypass",
+    "type": "road",
+    "jurisdictionId": "jur_C",
+    "jurisdictionName": "Zone C: South",
+    "coordinates": { "x": 460, "y": 645 },
+    "description": "Underutilized high-capacity bypass recommended for diverted West-bound traffic.",
+    "aliases": ["Corridor C", "South Bypass", "Ring Road Connector"]
+  }
+]
